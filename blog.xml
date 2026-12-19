@@ -13,8 +13,10 @@
 <url>https://vbaliga.github.io/images/vbaliga.github.io - social preview.png</url>
 <title>vbaliga.github.io</title>
 <link>https://vbaliga.github.io/blog.html</link>
+<height>72</height>
+<width>144</width>
 </image>
-<generator>quarto-1.10.18</generator>
+<generator>quarto-1.11.9</generator>
 <lastBuildDate>Sat, 27 Jun 2020 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Replace text within all cells of a specific column in R</title>
